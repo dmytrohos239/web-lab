@@ -14,85 +14,64 @@
     </div>
 
     <div class="nav">
-        <ul>
+        <ul class="menu">
+            <li><a href="#home">Головна</a></li>
             <li><a href="#about">Про мене</a></li>
-            <li><a href="#skills">Компетентності</a></li>
-            <li><a href="#interests">Інтереси</a></li>
-            <li><a href="#goals">Мої цілі</a></li>
-            <li><a href="#contact">Зворотний зв'язок</a></li>
+            <li><a href="#skills">Навички</a></li>
+            <li><a href="#projects">Проєкти</a></li>
+            <li><a href="#education">Освіта</a></li>
+            <li><a href="#contact">Контакти</a></li>
         </ul>
     </div>
 
-    <div class="content">
+    <div class="content" id="home">
         <div class="block" id="about">
             <h2>Про мене</h2>
-            <img src="assets/images/icons/photo.jpg" alt="Фото Діми Госєдла" class="profile-img">
-            <p>
-                Мене звати <strong>Діма Госєдло</strong>. Я вивчаю основи веброзробки 
-                та створення сайтів. Подобається працювати з кодом і розбиратися, як влаштовані вебсторінки.
-            </p>
-            <p>
-                Зараз вивчаю мову розмітки <b>HTML5</b>, таблиці стилів <b>CSS3</b> 
-                та роботу з системою контролю версій <em>Git</em>.
-            </p>
-            <div class="clear"></div>
+            <div class="about-flex">
+                <img src="assets/images/icons/photo.jpg" alt="Фото Діми Госєдла" class="profile-img">
+                <div class="about-text">
+                    <p>
+                        Мене звати <strong>Діма Госєдло</strong>. Я вивчаю основи веброзробки 
+                        та створення сайтів. Подобається працювати з кодом і розбиратися, як влаштовані вебсторінки.
+                    </p>
+                    <p>
+                        Зараз вивчаю мову розмітки <b>HTML5</b>, таблиці стилів <b>CSS3</b> (зокрема Flexbox) 
+                        та роботу з системою контролю версій <em>Git</em>.
+                    </p>
+                </div>
+            </div>
         </div>
 
-        <div class="block" id="skills">
-            <h2>Мої професійні компетентності</h2>
-            <p>Рівень володіння технологіями та інструментами:</p>
-            <table class="skills-table">
-                <tr>
-                    <th>Технологія</th>
-                    <th>Рівень володіння</th>
-                    <th>Де використовувалася</th>
-                </tr>
-                <tr>
-                    <td>HTML5</td>
-                    <td>Високий</td>
-                    <td>Створення структури вебсторінок, списків, таблиць і форм</td>
-                </tr>
-                <tr>
-                    <td>CSS3</td>
-                    <td>Середній</td>
-                    <td>Оформлення портфоліо, стилізація блоків, меню та форм</td>
-                </tr>
-                <tr>
-                    <td>Git та GitHub</td>
-                    <td>Середній</td>
-                    <td>Контроль версій проєкту, збереження комітів, публікація коду</td>
-                </tr>
-                <tr>
-                    <td>Visual Studio Code</td>
-                    <td>Високий</td>
-                    <td>Написання та форматування коду, робота з Live Server</td>
-                </tr>
-            </table>
-        </div>
+        <!-- Блок компонування на Flexbox: Навички, Проєкти, Освіта -->
+        <div class="flex-cards">
+            <div class="card-item" id="skills">
+                <h2>Навички</h2>
+                <ul>
+                    <li>HTML5 (семантика, таблиці, форми)</li>
+                    <li>CSS3 (блочна модель, Flexbox)</li>
+                    <li>Git та GitHub</li>
+                    <li>Visual Studio Code</li>
+                </ul>
+            </div>
 
-        <div class="block" id="interests">
-            <h2>Професійні інтереси</h2>
-            <ul>
-                <li>Верстка вебсторінок (HTML та CSS)</li>
-                <li>Оформлення користувацьких інтерфейсів</li>
-                <li>Робота з системами контролю версій</li>
-                <li>Основи програмування на JavaScript</li>
-            </ul>
-        </div>
+            <div class="card-item" id="projects">
+                <h2>Проєкти</h2>
+                <ul>
+                    <li>Особисте вебпортфоліо</li>
+                    <li>Анкета користувача (HTML-форма)</li>
+                    <li>Таблиця професійних навичок</li>
+                </ul>
+            </div>
 
-        <div class="block" id="goals">
-            <h2>Мої цілі</h2>
-            <ol>
-                <li>Опанувати сучасну верстку сайтів за допомогою HTML5 та CSS3.</li>
-                <li>Навчитися створювати адаптивні сайти для різних пристроїв.</li>
-                <li>Опублікувати власне портфоліо на GitHub Pages.</li>
-                <li>Вивчити основи JavaScript та створити перший інтерактивний проєкт.</li>
-            </ol>
+            <div class="card-item" id="education">
+                <h2>Освіта</h2>
+                <p><strong>Напрям:</strong> Інформаційні технології та веброзробка</p>
+                <p><strong>Курс:</strong> Основи HTML5, CSS3 та Git (2026)</p>
+            </div>
         </div>
 
         <div class="block" id="contact">
-            <h2>Зворотний зв'язок</h2>
-            <p>Маєте запитання чи пропозиції? Заповніть форму нижче:</p>
+            <h2>Контакти</h2>
             <form class="contact-form" action="#" method="post">
                 <div class="form-group">
                     <label for="name">Ваше ім'я:</label>
@@ -102,20 +81,6 @@
                 <div class="form-group">
                     <label for="email">Ваш Email:</label>
                     <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="phone">Номер телефону:</label>
-                    <input type="tel" id="phone" name="phone" placeholder="+38 (0XX) XXX-XX-XX">
-                </div>
-
-                <div class="form-group">
-                    <label for="topic">Тема повідомлення:</label>
-                    <select id="topic" name="topic">
-                        <option value="cooperation">Співпраця</option>
-                        <option value="question">Запитання щодо проєкту</option>
-                        <option value="feedback">Відгук про сайт</option>
-                    </select>
                 </div>
 
                 <div class="form-group">
