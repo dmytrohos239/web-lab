@@ -3,75 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Портфоліо - Діма Госєдло</title>
+    <title>Портфоліо — Діма Госєдло</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-    <div class="header">
+    <header class="header">
         <h1>Діма Госєдло</h1>
         <p>Майбутній веброзробник</p>
-    </div>
+    </header>
 
-    <div class="nav">
+    <nav class="nav">
         <ul class="menu">
-            <li><a href="#home">Головна</a></li>
             <li><a href="#about">Про мене</a></li>
             <li><a href="#skills">Навички</a></li>
             <li><a href="#projects">Проєкти</a></li>
             <li><a href="#education">Освіта</a></li>
             <li><a href="#contact">Контакти</a></li>
         </ul>
-    </div>
+    </nav>
 
-    <div class="content" id="home">
-        <div class="block" id="about">
+    <main class="content">
+        <!-- Секція 1: Про мене -->
+        <section class="block" id="about">
             <h2>Про мене</h2>
             <div class="about-flex">
                 <img src="assets/images/icons/photo.jpg" alt="Фото Діми Госєдла" class="profile-img">
-                <div class="about-text">
+                <div>
                     <p>
                         Мене звати <strong>Діма Госєдло</strong>. Я вивчаю основи веброзробки 
                         та створення сайтів. Подобається працювати з кодом і розбиратися, як влаштовані вебсторінки.
                     </p>
                     <p>
-                        Зараз вивчаю мову розмітки <b>HTML5</b>, таблиці стилів <b>CSS3</b> (зокрема Flexbox) 
-                        та роботу з системою контролю версій <em>Git</em>.
+                        Зараз я опановую семантичну верстку на <b>HTML5</b>, каскадні таблиці стилів <b>CSS3</b> 
+                        (блочну модель, Flexbox, позиціонування) та роботу з <em>Git і GitHub</em>.
                     </p>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Блок компонування на Flexbox: Навички, Проєкти, Освіта -->
-        <div class="flex-cards">
-            <div class="card-item" id="skills">
-                <h2>Навички</h2>
-                <ul>
-                    <li>HTML5 (семантика, таблиці, форми)</li>
-                    <li>CSS3 (блочна модель, Flexbox)</li>
-                    <li>Git та GitHub</li>
-                    <li>Visual Studio Code</li>
-                </ul>
+        <!-- Секція 2: Навички (Список + Таблиця) -->
+        <section class="block" id="skills">
+            <h2>Професійні навички</h2>
+            <p>Основні інструменти, якими я володію:</p>
+            <ul class="skills-list">
+                <li>HTML5 (семантична розмітка, форми, таблиці)</li>
+                <li>CSS3 (блочна модель, Flexbox, позиціонування)</li>
+                <li>Git та GitHub (контроль версій, публікація проєктів)</li>
+                <li>Visual Studio Code (робота з розширеннями та терміналом)</li>
+            </ul>
+
+            <table class="skills-table">
+                <tr>
+                    <th>Технологія</th>
+                    <th>Рівень володіння</th>
+                    <th>Практичне застосування</th>
+                </tr>
+                <tr>
+                    <td>HTML5</td>
+                    <td>Високий</td>
+                    <td>Створення структури сторінок, списків, таблиць і форм</td>
+                </tr>
+                <tr>
+                    <td>CSS3</td>
+                    <td>Середній</td>
+                    <td>Стилізація блоків, навігації, сітки карток на Flexbox</td>
+                </tr>
+                <tr>
+                    <td>Git / GitHub</td>
+                    <td>Середній</td>
+                    <td>Збереження історії змін, коміти, робота з репозиторієм</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Секція 3: Проєкти (Flexbox + position: relative/absolute) -->
+        <section class="block" id="projects">
+            <h2>Навчальні проєкти</h2>
+            <div class="projects">
+                <article class="card">
+                    <span class="label">HTML / CSS</span>
+                    <h3>Особисте портфоліо</h3>
+                    <p>
+                        Багатосекційна вебсторінка з навігаційним меню, таблицею навичок, 
+                        картками проєктів та формою зворотного зв'язку.
+                    </p>
+                    <a href="#about" class="card-link">Переглянути</a>
+                </article>
+
+                <article class="card">
+                    <span class="label">Форми HTML5</span>
+                    <h3>Анкета користувача</h3>
+                    <p>
+                        Вебформа з різними типами полів введення: текстові поля, прапорці, 
+                        перемикачі, випадаючі списки та завантаження файлів.
+                    </p>
+                    <a href="#contact" class="card-link">Переглянути</a>
+                </article>
+
+                <article class="card">
+                    <span class="label">Git / GitHub</span>
+                    <h3>Репозиторій практики</h3>
+                    <p>
+                        Організація файлової структури проєкту, робота з терміналом VS Code, 
+                        фіксація етапів розробки через коміти.
+                    </p>
+                    <a href="#skills" class="card-link">Переглянути</a>
+                </article>
             </div>
+        </section>
 
-            <div class="card-item" id="projects">
-                <h2>Проєкти</h2>
-                <ul>
-                    <li>Особисте вебпортфоліо</li>
-                    <li>Анкета користувача (HTML-форма)</li>
-                    <li>Таблиця професійних навичок</li>
-                </ul>
-            </div>
+        <!-- Секція 4: Освіта -->
+        <section class="block" id="education">
+            <h2>Освіта та цілі</h2>
+            <ol>
+                <li><strong>2026 рік:</strong> Вивчення курсу «Основи веброзробки (HTML5, CSS3, Git)».</li>
+                <li><strong>Найближча мета:</strong> Опанувати адаптивну верстку для мобільних пристроїв.</li>
+                <li><strong>Наступний крок:</strong> Почати вивчення мови програмування JavaScript.</li>
+            </ol>
+        </section>
 
-            <div class="card-item" id="education">
-                <h2>Освіта</h2>
-                <p><strong>Напрям:</strong> Інформаційні технології та веброзробка</p>
-                <p><strong>Курс:</strong> Основи HTML5, CSS3 та Git (2026)</p>
-            </div>
-        </div>
-
-        <div class="block" id="contact">
+        <!-- Секція 5: Контакти -->
+        <section class="block" id="contact">
             <h2>Контакти</h2>
+            <p>Зв'язатися зі мною можна через форму зворотного зв'язку:</p>
             <form class="contact-form" action="#" method="post">
                 <div class="form-group">
                     <label for="name">Ваше ім'я:</label>
@@ -84,18 +139,27 @@
                 </div>
 
                 <div class="form-group">
+                    <label for="topic">Тема повідомлення:</label>
+                    <select id="topic" name="topic">
+                        <option value="project">Щодо проєктів</option>
+                        <option value="coop">Співпраця</option>
+                        <option value="other">Інше запитання</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
                     <label for="message">Повідомлення:</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Напишіть текст повідомлення..." required></textarea>
+                    <textarea id="message" name="message" rows="4" placeholder="Напишіть ваше повідомлення..." required></textarea>
                 </div>
 
                 <button type="submit" class="btn-submit">Надіслати</button>
             </form>
-        </div>
-    </div>
+        </section>
+    </main>
 
-    <div class="footer">
-        <p>© 2026 Діма Госєдло</p>
-    </div>
+    <footer class="footer">
+        <p>© 2026 Діма Госєдло. Усі права захищено.</p>
+    </footer>
 
 </body>
 </html>

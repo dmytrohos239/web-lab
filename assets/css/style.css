@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
@@ -24,10 +28,13 @@ body {
     font-size: 16px;
 }
 
-/* Навігаційне меню на Flexbox */
+/* Закріплене навігаційне меню (position + z-index + Flexbox) */
 .nav {
     background-color: #34495e;
     padding: 10px 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .menu {
@@ -55,7 +62,7 @@ body {
     color: #ffd700;
 }
 
-/* Основний контент */
+/* Основний контейнер */
 .content {
     max-width: 900px;
     margin: 20px auto;
@@ -65,19 +72,19 @@ body {
 .block {
     background-color: white;
     border: 1px solid #cccccc;
-    padding: 15px 20px;
-    margin-bottom: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
 }
 
-.block h2, .card-item h2 {
+.block h2 {
     margin-top: 0;
     font-size: 20px;
     color: #2c3e50;
     border-bottom: 1px solid #eeeeee;
-    padding-bottom: 5px;
+    padding-bottom: 6px;
 }
 
-/* Блок Про мене на Flexbox */
+/* Про мене */
 .about-flex {
     display: flex;
     align-items: center;
@@ -91,34 +98,94 @@ body {
     border: 1px solid #cccccc;
 }
 
-/* Flexbox-сітка карток: Навички, Проєкти, Освіта */
-.flex-cards {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-bottom: 15px;
-}
-
-.card-item {
-    flex: 1 1 260px;
-    background-color: white;
-    border: 1px solid #cccccc;
-    padding: 15px 20px;
-    transition: border-color 0.3s;
-}
-
-.card-item:hover {
-    border-color: #2c3e50;
-}
-
-ul {
-    margin: 10px 0;
+/* Списки */
+.skills-list, ol {
+    margin: 10px 0 15px 0;
     padding-left: 20px;
 }
 
 li {
     margin-bottom: 5px;
+}
+
+/* Таблиця */
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.skills-table th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.skills-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Картки проєктів (Flexbox + position: relative / absolute) */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    position: relative;
+    flex: 1 1 260px;
+    background-color: #fafafa;
+    border: 1px solid #cccccc;
+    padding: 32px 15px 15px 15px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.card:hover {
+    border-color: #2c3e50;
+    background-color: #ffffff;
+}
+
+.label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #2c3e50;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+}
+
+.card h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    color: #2c3e50;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 0 0 12px 0;
+}
+
+.card-link {
+    display: inline-block;
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid #2c3e50;
+    transition: color 0.3s;
+}
+
+.card-link:hover {
+    color: #0056b3;
 }
 
 /* Форма */
@@ -133,13 +200,13 @@ li {
 }
 
 .contact-form input,
+.contact-form select,
 .contact-form textarea {
     width: 100%;
     padding: 8px;
     border: 1px solid #cccccc;
     font-family: Arial, sans-serif;
     font-size: 14px;
-    box-sizing: border-box;
 }
 
 .btn-submit {
