@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета користувача - Варіант 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        h2 {
+            text-align: center;
+        }
+        table {
+            width: 600px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #90ee90;
+            border: 2px solid #006400;
+        }
+        th {
+            background-color: #00b050;
+            color: #003300;
+            padding: 8px;
+            border: 1px solid #006400;
+        }
+        td {
+            padding: 10px;
+            vertical-align: top;
+            border: 1px solid #006400;
+            width: 50%;
+        }
+        .footer-row {
+            background-color: #006400;
+            text-align: center;
+        }
+        input[type="text"], input[type="password"] {
+            width: 90%;
+            margin-bottom: 8px;
+        }
+        select {
+            width: 80%;
+            margin-bottom: 10px;
+        }
+        textarea {
+            width: 95%;
+            height: 60px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Анкета користувача</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <th>Особисті дані</th>
+                <th>Захоплення</th>
+            </tr>
+            <tr>
+                <td>
+                    <label for="username">Ваше ім'я:</label><br>
+                    <input type="text" id="username" name="username"><br>
+
+                    <label for="userpass">Ваш пароль:</label><br>
+                    <input type="password" id="userpass" name="userpass"><br>
+
+                    <label for="userphoto">Ваше фото:</label><br>
+                    <input type="file" id="userphoto" name="userphoto">
+                </td>
+                <td>
+                    <input type="checkbox" id="comp" name="hobby" value="comp" checked>
+                    <label for="comp">Комп'ютери та Інтернет</label><br>
+
+                    <input type="checkbox" id="lit" name="hobby" value="lit">
+                    <label for="lit">Література та мистецтво</label><br>
+
+                    <input type="checkbox" id="music" name="hobby" value="music">
+                    <label for="music">Музика</label><br>
+
+                    <input type="checkbox" id="auto" name="hobby" value="auto">
+                    <label for="auto">Автомобілі</label><br>
+
+                    <input type="checkbox" id="sport" name="hobby" value="sport">
+                    <label for="sport">Спорт та активний відпочинок</label>
+                </td>
+            </tr>
+            <tr>
+                <th>Місце проживання</th>
+                <th>Коментарі</th>
+            </tr>
+            <tr>
+                <td>
+                    <select name="city" size="5">
+                        <option disabled selected>--Виберіть місто--</option>
+                        <option value="kyiv">Київ</option>
+                        <option value="lutsk">Луцьк</option>
+                        <option value="lviv">Львів</option>
+                        <option value="odesa">Одеса</option>
+                    </select><br>
+
+                    <select name="country">
+                        <option disabled selected>--Виберіть країну--</option>
+                        <option value="ua">Україна</option>
+                        <option value="pl">Польща</option>
+                        <option value="de">Німеччина</option>
+                    </select>
+                </td>
+                <td>
+                    <textarea name="comments"></textarea><br>
+
+                    <input type="radio" id="first" name="visit" value="first" checked>
+                    <label for="first">Я вперше на сторінці</label><br>
+
+                    <input type="radio" id="again" name="visit" value="again">
+                    <label for="again">Я тут не вперше</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="footer-row">
+                    <button type="submit">Надіслати</button>
+                    <button type="reset">Очистити</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>

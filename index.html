@@ -16,9 +16,10 @@
     <div class="nav">
         <ul>
             <li><a href="#about">Про мене</a></li>
-            <li><a href="#skills">Мої навички</a></li>
-            <li><a href="#interests">Професійні інтереси</a></li>
+            <li><a href="#skills">Компетентності</a></li>
+            <li><a href="#interests">Інтереси</a></li>
             <li><a href="#goals">Мої цілі</a></li>
+            <li><a href="#contact">Зворотний зв'язок</a></li>
         </ul>
     </div>
 
@@ -38,16 +39,35 @@
         </div>
 
         <div class="block" id="skills">
-            <h2>Мої навички</h2>
-            <p>Технології та інструменти, з якими я працюю:</p>
-            <ul class="skills-list">
-                <li>✓ HTML5</li>
-                <li>✓ CSS3</li>
-                <li>✓ Git</li>
-                <li>✓ GitHub</li>
-                <li>✓ Visual Studio Code</li>
-                <li>✓ Figma</li>
-            </ul>
+            <h2>Мої професійні компетентності</h2>
+            <p>Рівень володіння технологіями та інструментами:</p>
+            <table class="skills-table">
+                <tr>
+                    <th>Технологія</th>
+                    <th>Рівень володіння</th>
+                    <th>Де використовувалася</th>
+                </tr>
+                <tr>
+                    <td>HTML5</td>
+                    <td>Високий</td>
+                    <td>Створення структури вебсторінок, списків, таблиць і форм</td>
+                </tr>
+                <tr>
+                    <td>CSS3</td>
+                    <td>Середній</td>
+                    <td>Оформлення портфоліо, стилізація блоків, меню та форм</td>
+                </tr>
+                <tr>
+                    <td>Git та GitHub</td>
+                    <td>Середній</td>
+                    <td>Контроль версій проєкту, збереження комітів, публікація коду</td>
+                </tr>
+                <tr>
+                    <td>Visual Studio Code</td>
+                    <td>Високий</td>
+                    <td>Написання та форматування коду, робота з Live Server</td>
+                </tr>
+            </table>
         </div>
 
         <div class="block" id="interests">
@@ -68,6 +88,43 @@
                 <li>Опублікувати власне портфоліо на GitHub Pages.</li>
                 <li>Вивчити основи JavaScript та створити перший інтерактивний проєкт.</li>
             </ol>
+        </div>
+
+        <div class="block" id="contact">
+            <h2>Зворотний зв'язок</h2>
+            <p>Маєте запитання чи пропозиції? Заповніть форму нижче:</p>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Ваше ім'я:</label>
+                    <input type="text" id="name" name="name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Ваш Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Номер телефону:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+38 (0XX) XXX-XX-XX">
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Тема повідомлення:</label>
+                    <select id="topic" name="topic">
+                        <option value="cooperation">Співпраця</option>
+                        <option value="question">Запитання щодо проєкту</option>
+                        <option value="feedback">Відгук про сайт</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Напишіть текст повідомлення..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Надіслати</button>
+            </form>
         </div>
     </div>
 
